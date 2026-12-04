@@ -78,8 +78,8 @@ Here are some ideas to get you started:
   </tr>
   <tr>
     <td>
-      <b>Convert 8cracker WiFi cracker into a TUI program</b><br />
-      <sub>Update: Port to Go for zero runtime dependencies. (<a href="https://github.com/the-hollowclan/8cracker">`See 8cracker`</a>)</sub>
+      <b>Fix potential DOS bug in Echo rule/b><br />
+      <sub>Ensure consistency in enforcing assigned memory limit on file processing (<a href="https://github.com/labstack/echo/pull/3266">`See 8cracker`</a>)</sub>
     </td>
     <td>
       <a href="0">
@@ -89,23 +89,23 @@ Here are some ideas to get you started:
   </tr>
   <tr>
     <td>
-      <b>Smart API abuse detection</b><br />
-      <sub>Module: Added API abuse detection middleware to `echox` suite</sub>
+      <b>Fix bearer tokens leak in `agentbus` cli</b><br />
+      <sub>Add 2 phase redaction layers</sub>
     </td>
     <td>
-      <a href="https://github.com/labstack/echo/pull/2910">
+      <a href="https://github.com/StaysUp/agentbus/pull/253">
         <img src="https://img.shields.io/badge/Status-Passed-green?style=flat-square" />
       </a>
     </td>
   </tr>
   <tr>
     <td>
-      <b>PR contribution to labstack/echo</b><br />
-      <sub>Feature: Improved Echo's runtime performance (e.SkipMiddlewareOn404)</sub>
+      <b>correct request binding error codes in Echo</b><br />
+      <sub>fix map binding</sub>
     </td>
     <td>
-      <a href="https://github.com/labstack/echo/pull/2910">
-        <img src="https://img.shields.io/badge/Status-Closed-red?style=flat-square" />
+      <a href="https://github.com/labstack/echo/pull/3236">
+        <img src="https://img.shields.io/badge/Status-Merged-green?style=flat-square" />
       </a>
     </td>
   </tr>
