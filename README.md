@@ -24,19 +24,19 @@ Here are some ideas to get you started:
     <td width="33%" valign="top">
       <div align="center">
         <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-        <h4>LurkerX</h4>
-        <p>Improve codebase for LurkerX open-source tool.</p>
-        <a href="https://github.com/the-hollowclan/LurkerX">
+        <h4>http-keystone</h4>
+        <p>Fast production batteries middleware suite for Echo web framework</p>
+        <a href="https://github.com/its-ernest/http-keystone">
           <img src="https://img.shields.io/badge/View_Project-2ea44f?style=flat-square" />
         </a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-        <h4>echox</h4>
-        <p>Enterprise middleware for Echo v5 with built-in idempotency.</p>
-        <a href="https://github.com/its-ernest/echox">
+        <img src="https://img.shields.io/badge/Python-00ADD8?style=for-the-badge&logo=python&logoColor=seablue" />
+        <h4>RT-Wallpaper for Windows</h4>
+        <p>Application for transforming your Desktop into a live wallpaper video of your choice</p>
+        <a href="https://github.com/its-ernest/RT-Wallpaper">
           <img src="https://img.shields.io/badge/View_Project-2ea44f?style=flat-square" />
         </a>
       </div>
@@ -79,10 +79,10 @@ Here are some ideas to get you started:
   <tr>
     <td>
       <b>Fix potential DOS bug in Echo rule/b><br />
-      <sub>Ensure consistency in enforcing assigned memory limit on file processing (<a href="https://github.com/labstack/echo/pull/3266">`See 8cracker`</a>)</sub>
+      <sub>Ensure consistency in enforcing assigned memory limit on file processing (<a href="https://github.com/labstack/echo/pull/3266">`See PR`</a>)</sub>
     </td>
     <td>
-      <a href="0">
+      <a href="https://github.com/labstack/echo/pull/3266">
         <img src="https://img.shields.io/badge/Status-Passed-green?style=flat-square" />
       </a>
     </td>
