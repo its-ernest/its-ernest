@@ -36,7 +36,7 @@ Here are some ideas to get you started:
         <img src="https://img.shields.io/badge/Python-00ADD8?style=for-the-badge&logo=python&logoColor=seablue" />
         <h4>RT-Wallpaper for Windows</h4>
         <p>Application for transforming your Desktop into a live wallpaper video of your choice</p>
-        <a href="https://github.com/its-ernest/RT-Wallpaper">
+        <a href="https://github.com/its-ernest/RT-Wallpaper-Windows">
           <img src="https://img.shields.io/badge/View_Project-2ea44f?style=flat-square" />
         </a>
       </div>
