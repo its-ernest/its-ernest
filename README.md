@@ -72,7 +72,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <a href="https://github.com/AzureAD/microsoft-authentication-library-for-python/pull/972">
-        <img src="https://img.shields.io/badge/Status-Approved-violet?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Approved-indigo?style=flat-square" />
       </a>
     </td>
   </tr>
@@ -83,7 +83,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <a href="https://github.com/labstack/echo/pull/3266">
-        <img src="https://img.shields.io/badge/Status-Merged-violet?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Merged-indigo?style=flat-square" />
       </a>
     </td>
   </tr>
@@ -105,7 +105,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <a href="https://github.com/labstack/echo/pull/3236">
-        <img src="https://img.shields.io/badge/Status-Merged-violet?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Merged-indigo?style=flat-square" />
       </a>
     </td>
   </tr>
