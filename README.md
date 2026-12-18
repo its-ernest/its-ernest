@@ -72,7 +72,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <a href="https://github.com/AzureAD/microsoft-authentication-library-for-python/pull/972">
-        <img src="https://img.shields.io/badge/Status-Approved-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Approved-violet?style=flat-square" />
       </a>
     </td>
   </tr>
@@ -83,29 +83,29 @@ Here are some ideas to get you started:
     </td>
     <td>
       <a href="https://github.com/labstack/echo/pull/3266">
-        <img src="https://img.shields.io/badge/Status-Passed-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Merged-violet?style=flat-square" />
       </a>
     </td>
   </tr>
   <tr>
     <td>
-      <b>Fix bearer tokens leak in `agentbus` cli</b><br />
+      <b>Fix bearer tokens leak in `agentbus` cli </b><br />
       <sub>Add 2 phase redaction layers</sub>
     </td>
     <td>
       <a href="https://github.com/StaysUp/agentbus/pull/253">
-        <img src="https://img.shields.io/badge/Status-Passed-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Passed-indigo?style=flat-square" />
       </a>
     </td>
   </tr>
   <tr>
     <td>
-      <b>correct request binding error codes in Echo</b><br />
+      <b>correct request binding error codes in Echo </b><br />
       <sub>fix map binding</sub>
     </td>
     <td>
       <a href="https://github.com/labstack/echo/pull/3236">
-        <img src="https://img.shields.io/badge/Status-Merged-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/Status-Merged-violet?style=flat-square" />
       </a>
     </td>
   </tr>
